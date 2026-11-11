@@ -10,4 +10,4 @@ pgdata/
 *.db
 *.sqlite
 *.sqlite3
-.github/context-mode/sessions
+.github/context-mode/
