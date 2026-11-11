@@ -12,6 +12,7 @@ export default function SCIConfig() {
   const [resetting, setResetting] = useState(false);
   const [form, setForm] = useState({
     name: '',
+    legal_form: 'SCI',
     siren: '',
     siret: '',
     rcs: '',
@@ -36,6 +37,7 @@ export default function SCIConfig() {
         setCurrentUser(me);
         setForm({
           name: s.name,
+          legal_form: s.legal_form ?? 'SCI',
           siren: s.siren,
           siret: s.siret || '',
           rcs: s.rcs,
@@ -142,6 +144,15 @@ export default function SCIConfig() {
                 value={form.name}
                 onChange={(e) => update('name', e.target.value)}
                 placeholder="MA SCI"
+              />
+            </div>
+            <div>
+              <label className={labelClass}>Forme juridique</label>
+              <input
+                className={inputClass}
+                value={form.legal_form}
+                onChange={(e) => update('legal_form', e.target.value)}
+                placeholder="SCI"
               />
             </div>
             <div>

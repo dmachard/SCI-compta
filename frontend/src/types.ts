@@ -19,6 +19,7 @@ export interface TokenResponse {
 export interface SCI {
   id: number;
   name: string;
+  legal_form?: string;
   siren: string;
   siret: string;
   rcs: string;

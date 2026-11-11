@@ -42,6 +42,7 @@ class SCI(Base):
 
     id: Mapped[int] = mapped_column(primary_key=True)
     name: Mapped[str] = mapped_column(String(255), default="")
+    legal_form: Mapped[str] = mapped_column(String(50), default="SCI")
     siren: Mapped[str] = mapped_column(String(20), default="")
     siret: Mapped[str] = mapped_column(String(20), default="")
     rcs: Mapped[str] = mapped_column(String(100), default="")

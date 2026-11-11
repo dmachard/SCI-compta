@@ -39,6 +39,7 @@ class UserResponse(BaseModel):
 
 class SCIUpdate(BaseModel):
     name: str | None = None
+    legal_form: str | None = None
     siren: str | None = None
     siret: str | None = None
     rcs: str | None = None
@@ -56,6 +57,7 @@ class SCIUpdate(BaseModel):
 class SCIResponse(BaseModel):
     id: int
     name: str
+    legal_form: str = "SCI"
     siren: str
     siret: str = ""
     rcs: str
