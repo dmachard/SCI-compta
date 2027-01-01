@@ -1,5 +1,5 @@
-fastapi==0.165.*
-uvicorn[standard]==0.54.*
+fastapi==0.170.*
+uvicorn[standard]==0.58.*
 sqlalchemy==2.1.*
 psycopg[binary]==3.*
 alembic==1.20.*
