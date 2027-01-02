@@ -42,7 +42,7 @@ export function autoDetectFromFilename(fileName: string, availableCategories: st
   category: string;
 } {
   const fn = fileName.toLowerCase();
-  const yearMatch = fn.match(/\b(202\d)\b/);
+  const yearMatch = fn.match(/(?<!\d)(20\d{2})(?!\d)/);
   const detectedYear = yearMatch ? parseInt(yearMatch[1], 10) : new Date().getFullYear();
 
   // Détection par correspondance directe avec les catégories existantes
